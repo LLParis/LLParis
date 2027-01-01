@@ -14,7 +14,7 @@ class UnifiedModelFactory:
 
     founder = "London Paris"
     machine = "one RTX 5090"
-    goal    = "the best small AI in the world, from scratch"
+    goal    = "the best small LLM in the world, from scratch"
 
     def build(self):
         model = noise()                      # every model starts as random numbers
@@ -82,11 +82,11 @@ It rewrites its own design, then has to show it really got better.
 ```text
   2027
    │
-   ●  NOW    Small models from scratch. The first study, with its raw results.
+   ●  NOW    Small LLMs, pretrained from scratch. The first study, with its raw results.
    │
-   ○  NEXT   One billion parameters, and an agent that improves itself.
+   ○  NEXT   Bigger LLMs, and an agent harness that improves itself.
    │
-   ○  THEN   The best small AI in the world, in your hands.
+   ○  THEN   The best small LLM in the world, on your own machine.
    │
    ∞         Everybody gets the same intelligence.
 ```
