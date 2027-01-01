@@ -21,7 +21,7 @@ jobs:
           github_user_name: LLParis
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#FFF3DF&color_dots=#161B22,#4A3418,#8A5F26,#CC8A33,#FFC46B
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
