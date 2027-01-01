@@ -9,30 +9,32 @@
 </div>
 
 ```python
-class UnifiedModelFactory:
-    """Everybody deserves the same intelligence. So we're building it."""
+class LLM:
+    """I'm pretraining this from scratch,
+    by myself, on one RTX 5090."""
 
-    founder = "London Paris"
-    machine = "one RTX 5090"
-    goal    = "the best small LLM in the world, from scratch"
+    name = None  # taking suggestions
+    parameters = 162_330_635
+    layers, width, heads = 12, 768, 12
+    optimizer = "Muon", "AdamW"
+    tokens_read = 524_288_000
+    loss = 10.83, 2.31  # start, end
+    can_do_math = False  # working on it
 
-    def build(self):
-        model = noise()                      # every model starts as random numbers
-        while not best_in_the_world(model):
-            model = self.train(model)
-            if compiles(model) and passes_hidden_tests(model):
-                self.publish(model, receipts=True)
-        return give(model, to=everyone)
-
-    def teach(self):
-        return everything_we_learn           # nothing held back
+    def next_run(self):
+        # one GPU, about one night
+        model = random_weights()
+        model.read(4_700_000_000)
+        if not passes_tests(model):
+            return self.next_run()
+        return give(model, everyone)
 ```
 
 <img src="assets/signal.svg" alt="" width="100%">
 
 ## Inside the factory
 
-<img src="assets/factory.svg" alt="Noise, train, judge, prove, everyone. Anything that fails the judge goes back to training." width="100%">
+<img src="assets/factory.svg" alt="Random weights, pretrain from scratch, judge with a compiler and tests, publish the raw numbers, give it to everyone. Anything that fails goes back to training." width="100%">
 
 ## What's being built
 
@@ -40,19 +42,19 @@ class UnifiedModelFactory:
 <tr>
 <td width="50%" valign="top">
 
-### [Unified Model Factory](https://github.com/LLParis/umf-signal)
+### [My 162M LLM](https://github.com/LLParis/umf-signal)
 
-<img src="https://img.shields.io/badge/STATUS-BUILDING-FFB347?style=flat-square&labelColor=0A0C10" alt="Status: building">
+<img src="https://img.shields.io/badge/STATUS-NEXT_RUN_LOADING-FFB347?style=flat-square&labelColor=0A0C10" alt="Status: next run loading">
 
 ```yaml
-what:    small models, from zero
-machine: 1x RTX 5090, 32 GB
-judge:   compiler + hidden tests
-rule:    no number without proof
-goal:    AI anyone can own
+what:  an LLM, from random weights
+size:  162M parameters, 12 layers
+read:  524M tokens
+loss:  10.83 to 2.31, held out
+next:  4.7B tokens in one night
 ```
 
-The lab, and its public home. Research, lessons and releases all land here.
+The first run is up, with [every raw number](https://github.com/LLParis/umf-signal/blob/main/research/2026-12-first-162m-run/README.md).
 
 </td>
 <td width="50%" valign="top">
@@ -65,7 +67,7 @@ The lab, and its public home. Research, lessons and releases all land here.
 what:    an agent that redesigns itself
 tests:   66 broken C and C++ projects
 locked:  33 kept unseen to the end
-judge:   the compiler. never another AI
+judge:   the compiler. never a model
 goal:    improvement you can prove
 ```
 
@@ -82,33 +84,31 @@ It rewrites its own design, then has to show it really got better.
 ```text
   2027
    │
-   ●  NOW    Small LLMs, pretrained from scratch. The first study, with its raw results.
+   ●  NOW   162M, first run is up
    │
-   ○  NEXT   Bigger LLMs, and an agent harness that improves itself.
+   ○  NEXT  4.7B tokens, then 250M
    │
-   ○  THEN   The best small LLM in the world, on your own machine.
+   ○  THEN  500M and 1B
    │
-   ∞         Everybody gets the same intelligence.
+   ∞        Everybody gets the same.
 ```
 
 ## The rules of the factory
 
 ```text
-  ┌──────────────────────────────────────────────────────────────┐
-  │                                                              │
-  │   1.  The best, or nothing at all.                           │
-  │   2.  If a number is published, so is the proof.             │
-  │   3.  Everything we learn, we teach.                         │
-  │   4.  The next great discovery could come from anyone.       │
-  │                                                              │
-  └──────────────────────────────────────────────────────────────┘
+┌───────────────────────────────────────┐
+│ 1. The best, or nothing at all.       │
+│ 2. No number without the proof.       │
+│ 3. Everything I learn, I teach.       │
+│ 4. The next discovery could be yours. │
+└───────────────────────────────────────┘
 ```
 
 ## On the workbench
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0A0C10?style=for-the-badge&logo=python&logoColor=FFB347) ![PyTorch](https://img.shields.io/badge/PyTorch-0A0C10?style=for-the-badge&logo=pytorch&logoColor=FFB347) ![RTX 5090](https://img.shields.io/badge/RTX_5090-0A0C10?style=for-the-badge&logo=nvidia&logoColor=FFB347) ![C++](https://img.shields.io/badge/C%2B%2B-0A0C10?style=for-the-badge&logo=cplusplus&logoColor=FFB347) ![Linux](https://img.shields.io/badge/Linux-0A0C10?style=for-the-badge&logo=linux&logoColor=FFB347) ![Swift](https://img.shields.io/badge/Swift-0A0C10?style=for-the-badge&logo=swift&logoColor=FFB347) ![SQLite](https://img.shields.io/badge/SQLite-0A0C10?style=for-the-badge&logo=sqlite&logoColor=FFB347) ![Git](https://img.shields.io/badge/Git-0A0C10?style=for-the-badge&logo=git&logoColor=FFB347)
+![Python](https://img.shields.io/badge/Python-0A0C10?style=for-the-badge&logo=python&logoColor=FFB347) ![PyTorch](https://img.shields.io/badge/PyTorch-0A0C10?style=for-the-badge&logo=pytorch&logoColor=FFB347) ![RTX 5090](https://img.shields.io/badge/RTX_5090-0A0C10?style=for-the-badge&logo=nvidia&logoColor=FFB347) ![C++](https://img.shields.io/badge/C%2B%2B-0A0C10?style=for-the-badge&logo=cplusplus&logoColor=FFB347) ![Linux](https://img.shields.io/badge/Linux-0A0C10?style=for-the-badge&logo=linux&logoColor=FFB347) ![Swift](https://img.shields.io/badge/Swift-0A0C10?style=for-the-badge&logo=swift&logoColor=FFB347) ![SQLite](https://img.shields.io/badge/SQLite-0A0C10?style=for-the-badge&logo=sqlite&logoColor=FFB347) ![CUDA](https://img.shields.io/badge/CUDA-0A0C10?style=for-the-badge&logo=nvidia&logoColor=FFB347) ![Git](https://img.shields.io/badge/Git-0A0C10?style=for-the-badge&logo=git&logoColor=FFB347)
 
 </div>
 
